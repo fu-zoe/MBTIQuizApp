@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">MBTI TEST APP</string>
+    <string name="quiz_app">MBTI Test</string>
+    <string name="welcome">Welcome</string>
+    <string name="next">Next</string>
+    <string name="finish">FINISH</string>
+    <string name="name">Name</string>
+    <string name="question_image">Question Image</string>
+    <string name="mbti_test">MBTI Test</string>
+    <string name="please_enter_your_name">Please enter your name</string>
+    <string name="start">START</string>
+    <string name="label_strengths">Strengths</string>
+    <string name="label_weaknesses">Weaknesses</string>
+    <string name="label_best_match">Best Match</string>
+</resources>

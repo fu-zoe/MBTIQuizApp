@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_questions"
+    tools:context=".ui.QuestionsActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="top|center"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/question_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="70dp"
+            android:gravity="center"
+            android:textColor="@color/black"
+            android:textSize="25sp"
+            android:textStyle="normal"
+            tools:text="Choose the option that describes you best" />
+
+        <ImageView
+            android:id="@+id/question_image"
+            android:layout_width="wrap_content"
+            android:layout_height="200dp"
+            android:layout_marginTop="15dp"
+            android:contentDescription="@string/question_image"
+            tools:src="@drawable/q13" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:orientation="horizontal"
+            android:weightSum="10">
+
+            <ProgressBar
+                android:id="@+id/progressBar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="8.5"
+                android:indeterminate="false"
+                android:max="10"
+                android:minHeight="50dp"
+                tools:progress="7" />
+
+            <TextView
+                android:id="@+id/text_view_progress"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginStart="5dp"
+                android:layout_weight="1.5"
+                android:textSize="15sp"
+                tools:text="0/10" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/text_view_option_one"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/default_option_bg"
+            android:gravity="center"
+            android:minHeight="60dp"
+            android:textColor="@android:color/darker_gray"
+            android:textSize="20sp"
+            android:textStyle="normal"
+            tools:text="Option 1" />
+
+        <TextView
+            android:id="@+id/text_view_option_two"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/default_option_bg"
+            android:gravity="center"
+            android:minHeight="60dp"
+            android:textColor="@android:color/darker_gray"
+            android:textSize="20sp"
+            android:textStyle="normal"
+            tools:text="Option 2" />
+
+        <TextView
+            android:id="@+id/text_view_option_three"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/default_option_bg"
+            android:gravity="center"
+            android:minHeight="60dp"
+            android:textColor="@android:color/darker_gray"
+            android:textSize="20sp"
+            android:textStyle="normal"
+            tools:text="Option 3" />
+
+        <TextView
+            android:id="@+id/text_view_option_four"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/default_option_bg"
+            android:gravity="center"
+            android:minHeight="60dp"
+            android:textColor="@android:color/darker_gray"
+            android:textSize="20sp"
+            android:textStyle="normal"
+            tools:text="Option 4" />
+
+        <Button
+            android:id="@+id/button_next"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/next"
+            android:textColor="@color/white" />
+
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>
